@@ -38,5 +38,5 @@ Estudiante de **Ingeniería en Sistemas de Información** en la **Universidad Te
 ---
 
 ### 📫 Contacto
-- **Email:** [mateocostilla123@gmail.com](mailto:mateocostilla123@gmail.com)
+- **Email:** [mateocostilla123@outlook.com](mailto:mateocostilla123@outlook.com)
 - **LinkedIn:** [Mateo Costilla](https://www.linkedin.com/in/mateo-costilla-309109235)
